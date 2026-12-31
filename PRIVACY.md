@@ -1,6 +1,6 @@
 # Face Me Ludo privacy policy
 
-Last changed: 30 December 2026
+Last changed: 31 December 2026
 
 Face Me Ludo is a game for phones made by Codes Cinema Services ("Codes Cinema"), Lagos, Nigeria. This page says what the game does with information.
 
@@ -20,13 +20,13 @@ You only use this part if you choose to play somebody online. The game then talk
 
 - **A random number.** The first time, the game makes up a random number for your copy of the game. Our server uses it to know the same copy again. It is not your phone number and it says nothing about who you are. We store it in a scrambled form.
 - **A made-up name and face.** The server gives you a name such as "Lucky Parrot". You cannot type a name, and there is no chat.
-- **The game itself.** Our server throws the dice. We keep the throws, the seeds you move and when your phone last asked for news, so that both phones show the same game.
+- **The game itself.** Our server throws the dice. We keep the throws, the seeds you move and when your phone last asked for news, so that every phone at the table shows the same game.
 
-The person you play sees your made-up name and face, whether you are there and how you play. Other people looking at the list see your made-up name while you are looking at it too.
+Up to four people play at one table. The others at your table see your made-up name and face, whether you are there and how you play. While your table still has an empty chair, everybody who looks at the list of tables sees your made-up name and face too.
 
 The line between the game and our server is encrypted. We do not sell this information or give it to advertisers.
 
-**How long we keep it.** Your place in the list goes when you leave the list. If your phone loses the line, it goes the next time a new player comes. Finished games are kept for two days and unfinished ones for up to 30 days after the last move. After that they are deleted the next time somebody opens the list.
+**How long we keep it.** Your chair at a table that has not started goes when you leave it, or shortly after your phone loses the line. A game is kept for up to 7 days after the last move, or one day after everybody has left it. After that it is deleted the next time somebody opens the list. Games for two that were played with version 1.0.0 or 1.0.1 are kept for two days after somebody ends them, and otherwise for up to 30 days after the last move.
 
 ## Looking for a new version
 
